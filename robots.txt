@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/repushield-review-management-software-for-agencies-php-script/sitemap.xml
